@@ -8,11 +8,13 @@ the heart, patchouli, vetiver, vanilla and white musk at the base.
 import os
 
 
-RECIPE = """Sunrise Over Rue Cambon (10 ml, beginner)
-Original inspired-by blend. You need: a 10 ml spray bottle, 7 ml perfumer's alcohol or vodka, 1 ml distilled water, 2 drops glycerin, oils: bergamot, Sicilian orange, May rose, jasmine, lychee, patchouli, vetiver, vanilla, white musk.
-Mix in order, base first: patchouli 4 drops, vetiver 2, vanilla 3, white musk 3. Heart: May rose 5, jasmine 4, lychee 2. Top: bergamot 5, Sicilian orange 4.
-Add alcohol, water, glycerin. Cap, roll in your palms 30 seconds. Rest 7 days in a dark cupboard, rolling daily. Spray a wrist, wait 10 minutes: too sharp, add 1 drop vanilla; too soft, add 1 drop bergamot.
-Bright citrus opens, May rose and jasmine glow mid-way, patchouli-vanilla leaves a clean warm trail. Patch-test first; keep from flames, eyes, children."""
+RECIPE = """Sunrise Over Rue Cambon — 10 ml inspired-by (~18%)
+Original blend from Coco's public notes, not the commercial formula. In ml (20 drops ≈ 1 ml).
+Need: 10 ml bottle, 8 ml perfumer's alcohol, 0.2 ml water; oils: bergamot FCF, orange, rose, jasmine, litchi, patchouli, vetiver, vanilla, white musk.
+Base first: patchouli .20, vetiver .10, vanilla .15, musk .15. Heart: rose .25, jasmine .20, litchi .10. Top: bergamot .25, orange .20 (oils 1.80 ml).
+Add alcohol then water, cap, roll 30s. Macerate 14 days dark, rolling daily 3 days. Judge on blotter/skin after 10 min.
+Fixes (1 drop, rest 48h): sharp +vanilla, sweet +bergamot, fades +patchouli, earthy +rose.
+Bright citrus, rose heart, clean patchouli-vanilla trail, 4–6h. Patch-test 24h; FCF is sun-safe. Keep from flames, children. Not for sale."""
 
 
 def main():
